@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng khám y tế An TÂm</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Phòng Khám Y Tế An Tâm</h1>
+        <p>Chăm sóc sức khỏe toàn diện cho bạn và gia đình</p> <br>
+        <img src="assets/img/doanhnghiep.jpg" alt="" width="350px" height="200px">
+        <img src="assets/img/gioithieu.jpg" alt="" width="350px" height="200px">
+        <img src="assets/img/tuvanonline.jpg" alt="" width="350px" height="200px">
+        <img src="assets/img/tiêmchung.jpg" alt="" width="350px" height="200px">
+    </header>
+
+    <div id="menu">
+        <ul>
+            <li><a href="index.html">Giới thiệu</a></li>
+            <li><a href="dichvu.html">Dịch vụ</a></li>
+            <li><a href="datlichkham.html">Đặt lịch khám</a></li>
+           
+        </ul>
+   </div>
+   
+   <form action="dangkithanhcong.html" >
+       <b><label for="ho va ten"> Họ và tên</label></b> <br> 
+       <input type="text" id="họ và tên" name="họ và tên" required> <br> 
+        <b><label for="so dien thoai"> số điện thoại</label></b> <br>
+       <input type="text" id="số điện thoại" name="số diện thoai" required> <br>
+       <b><label for="ngay kham"> Ngày khám</label></b> <br>
+       <input type="date" id="ngay kham" name="ngay kham" required> <br>
+       <b><label for="chon dich vu"> Chọn dịch vụ</label></b> <br>
+       <select name="chọn dịch vụ" id=" chon dich vu" required>
+          <option value="Khám tổng quát và chuyên khoa">Khám tổng quát và chuyên khoa </option>
+          <option value="Xét nghiệm, siêu âm, tiêm chủng, tư vấn sức khỏe">Xét nghiệm, siêu âm, tiêm chủng, tư vấn sức khỏe</option>
+          <option value="Khám sức khỏe định kỳ và cho doanh nghiệp">Khám sức khỏe định kỳ và cho doanh nghiệp</option>
+          <option value="Tư vấn online-khám sức khỏe online">Tư vấn online-khám sức khỏe online</option>
+       </select> <br>
+       <input type="radio" name="dia diem" required> <b>Tư vấn online </b><br>
+       <input type="radio" name="dia diem" required><b>Khám trực tiếp </b> <br>  <br>
+       <a href=""> <button>Đăng kí</button></a>
+         </form>
+
+   <footer>
+    📍Địa chỉ liên hệ: Phố Xốm, Phú Lương, Hà Đông, Hà Nội <br>
+    email: phongkhamantam@.com <br><br>
+        <h3><p>&copy;tbichs207</p></h3>
+    </footer>
+</body>
+</html>
